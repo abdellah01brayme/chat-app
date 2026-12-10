@@ -1,0 +1,6 @@
+{
+  "name": "Relay Chat Manager",
+  "description": "PostgreSQL-backed private and group chat management backend and interactive workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
